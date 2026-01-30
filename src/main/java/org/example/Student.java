@@ -2,6 +2,7 @@ package org.example;
 
 public class Student {
 
+ //variables or entities
     private int id;
     private String name;
     private int age;
